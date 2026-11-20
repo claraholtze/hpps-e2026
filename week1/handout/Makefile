@@ -9,6 +9,18 @@ roll: roll.c
 test: test_bitvec8.c bitvec8.c bitvec8.h
 	gcc $(CFLAGS) test_bitvec8.c bitvec8.c -o test_bitvec8 
 
+mynameis: mynameis.c
+	gcc $(CFLAGS) mynameis.c -o mynameis
+
+repeatme: repeatme.c
+	gcc $(CFLAGS) repeatme.c -o repeatme
+
+noAs: noAs.c
+	gcc $(CFLAGS) noAs.c -o noAs
+
+roll: rool.c
+	gcc $(CFLAGS) roll.c -o roll
+
 clean: 
 	rm -f guess
 	rm -f roll
