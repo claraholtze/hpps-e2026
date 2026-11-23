@@ -34,10 +34,22 @@ void test_bitvec8_print(void) {
   printf("Test %s!\n", __func__);
 }
 
+void test_bitvec8_set(void) {
+  uint8_t v = 0;
+  v = bitvec8_set(v, 0);
+  assert(v == 0x01);
+  v = bitvec8_set(v, 3);
+  assert(v == 0x09);
+  v = bitvec8_set(v, 7);
+  assert(v == 0x89);
+  printf("test_set passed\n");
+}
+
 int main(void) {
   test_bitvec8_from_int();
   test_bitvec8_to_int();
   test_bitvec8_print();
+  test_bitvec8_set();
 
   printf("All tests passed!\n");
   return 0;

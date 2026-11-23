@@ -1,0 +1,4 @@
+Hexadecimal. 0x(input), så 0x er bare notation
+
+Int main indikere at der returneres noget fra memory, virker selv hvis output er string
+

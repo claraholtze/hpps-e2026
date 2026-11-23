@@ -21,11 +21,11 @@ void bitvec8_print(bitvec8 v) {
 }
 
 bitvec8 bitvec8_set(bitvec8 v, int i) {
-  
+  return v | (1 << i);
 }
 
 bitvec8 bitvec8_clear(bitvec8 v, int i) {
-  // Din kode her
+  return v & ~(1 << i);
 }
 
 bool bitvec8_get(bitvec8 v, int i) {
