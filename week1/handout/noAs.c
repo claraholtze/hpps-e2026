@@ -6,7 +6,7 @@ int main(int argc, char *argv[]) {
         return 1;
     }
 
-    if (argv[1][0] == 'A') {
+    if ((argv[1][0] == 'A') || (argv[1][0] == 'a')) {
         printf("No beginning A's are allowed\n");
     } 
     else {

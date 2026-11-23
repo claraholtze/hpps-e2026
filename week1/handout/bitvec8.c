@@ -19,3 +19,31 @@ void bitvec8_print(bitvec8 v) {
   putchar('0' + ((v>>1) & 1));
   putchar('0' + (v & 1));
 }
+
+bitvec8 bitvec8_set(bitvec8 v, int i) {
+  
+}
+
+bitvec8 bitvec8_clear(bitvec8 v, int i) {
+  // Din kode her
+}
+
+bool bitvec8_get(bitvec8 v, int i) {
+  // Din kode her
+}
+
+bool bitvec8_all(bitvec8 v) {
+  // Din kode her
+}
+
+bool bitvec8_any(bitvec8 v) {
+  // Din kode her
+}
+
+bool bitvec8_none(bitvec8 v) {
+  // Din kode her
+}
+
+bool bitvec8_one(bitvec8 v) {
+  // Din kode her
+}

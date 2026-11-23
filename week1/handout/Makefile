@@ -18,10 +18,11 @@ repeatme: repeatme.c
 noAs: noAs.c
 	gcc $(CFLAGS) noAs.c -o noAs
 
-roll: rool.c
-	gcc $(CFLAGS) roll.c -o roll
 
 clean: 
 	rm -f guess
 	rm -f roll
 	rm -f test_bitvec8
+	rm -f mynameis
+	rm -f repeatme
+	rm -f noAs

@@ -6,6 +6,7 @@ int main(int argc, char* argv[]) {
   srand(time(NULL));
 
   // NdM  3d6 2d8
+
   int dice_dices[argc-1];
   int dice_sides[argc-1];
 
@@ -13,6 +14,10 @@ int main(int argc, char* argv[]) {
     int num_dice;
     int num_sides;
     if (sscanf(argv[i], "%dd%d", &num_dice, &num_sides) == 2) {
+      dice_dices[i-1] = num_dice;
+      dice_sides[i-1] = num_sides;
+    } else if (sscanf(argv[i], "d%d", &num_sides) == 1) {
+      num_dice = 1;
       dice_dices[i-1] = num_dice;
       dice_sides[i-1] = num_sides;
     } else {
