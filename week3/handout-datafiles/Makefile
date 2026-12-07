@@ -15,6 +15,10 @@ io.o: io.c
 sort.o: sort.c
 	$(CC) -c sort.c $(CFLAGS)
 
+sortsortpoints: sortpoints.c
+	$(CC) -c sortpoints.c $(CFLAGS)
+
+
 clean:
 	rm -f *.o
 
